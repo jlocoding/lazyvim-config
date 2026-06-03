@@ -70,5 +70,5 @@ keymap.set("v", "<Tab>", ">gv", { noremap = true, silent = true })
 
 -- Diagnostics
 keymap.set("n", "<leader>d", function()
-  vim.diagnostic.goto_next()
+  vim.diagnostic.jump({ direction = 1 })
 end, opts)
